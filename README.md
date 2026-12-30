@@ -64,6 +64,10 @@ Includes the 32-bit and 64-bit Windows versions, Linux, Freedom Designer, and th
 
 A short tour of what Freedom BASIC can do today, no download needed: **[slides](slides)**, starting with [01_cover.png](slides/01_cover.png).
 
+## Website
+
+**[freedombasic.github.io](https://freedombasic.github.io)** — the project page and the full help online.
+
 ## Help
 
 Help ships with every release, in **English and Greek**, as HTML pages and as `freedombasic_help.zip`. Press F1 in the IDE.
