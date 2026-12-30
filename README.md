@@ -4,6 +4,10 @@
 
 Free to try for one year: full features, including `.exe` creation. After that: programs up to 1800 lines and no `.exe` creation, unless you have a license (not on sale yet).
 
+![The Freedom BASIC IDE](images/ide.png)
+
+*The IDE with two files open: syntax colouring, editor tabs, a document minimap, and the statement list below. The program on screen prints text in nine languages — Freedom BASIC handles Unicode throughout.*
+
 ## What you get
 
 **The language** — a classic, easy-to-read BASIC dialect. No semicolons to forget, no boilerplate, no build system. Variables, loops, subroutines, arrays, string handling, file I/O.
