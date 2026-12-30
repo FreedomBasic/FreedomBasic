@@ -16,7 +16,7 @@ Free to try for one year: full features, including `.exe` creation. After that: 
 
 **Graphics and sound** — drawing, sprites, images, colour, timers.
 
-**An IDE that helps** — syntax colouring, auto-complete, auto-indent, find and replace, editor tabs, a side-by-side split view, and a source-level debugger that steps through *your* code, not machine code. Double-click an error message to jump to the line.
+**An IDE that helps** — syntax colouring with light and dark themes, auto-complete, auto-indent, find and replace, editor tabs, a side-by-side split view, a document minimap, and a source-level debugger that steps through *your* code, not machine code. Double-click an error message to jump to the line.
 
 **Freedom Designer** — draw your window with the mouse; it writes the form code for you, so you only write what the program actually does.
 
